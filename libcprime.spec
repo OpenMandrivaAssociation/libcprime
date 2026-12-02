@@ -5,11 +5,11 @@
 
 Name:           libcprime
 Version:        5.0.1
-Release:        1
+Release:        2
 Summary:        Libcprime is a library for bookmarking, saving recent activites, managing settings of CoreApps.
 License:        GPLv3
 Group:          System/Libraries
-URL:            https://gitlab.com/cubocore/coreapps/libcprime
+URL:            https://gitlab.com/cubocore/libcprime
 Source0:        https://gitlab.com/cubocore/coreapps/libcprime/-/archive/v%{version}/%{name}-v%{version}.tar.bz2
 
 BuildRequires: cmake
